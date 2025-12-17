@@ -61,9 +61,9 @@ vault-setup/
 
 Команда	Описание
 make help	        Показать справку по всем доступным командам
-make create_ssl	        Создать SSL сертификаты для защищенного соединения
+make create_ssl	    Создать SSL сертификаты для защищенного соединения
 make start_vault	Запустить сервер Vault с указанными конфигурациями
-make init_vault	        Инициализировать Vault (получить ключи распечатывания и root токен)
+make init_vault	    Инициализировать Vault (получить ключи распечатывания и root токен)
 make unseal_vault	Распечатать Vault с использованием ключей
 make first_login	Войти в Vault с использованием root токена
 make enable_auth	Включить метод аутентификации userpass
@@ -72,7 +72,7 @@ make enable_audit	Включить аудит в файл
 make write_policies	Записать политики доступа (admin и developer)
 make write_users	Создать пользователей и назначить им политики
 make setup	        Выполнить полную настройку Vault (все шаги выше)
-make	                Алиас для make setup
+make	            Алиас для make setup
 ```
 
 ## ⚙️ Конфигурация
